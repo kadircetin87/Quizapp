@@ -1,21 +1,105 @@
 body {
-    background-color: #007AFF !important;
+  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%) !important;
+  min-height: 100vh;
+}
+
+.navbar {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
 }
 
 .container {
-    min-height: 100vh;
-    background-color: #007AFF !important;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  min-height: calc(100vh - 56px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 12px;
 }
 
 .quiz-card {
-    width: 30rem;
+  width: 30rem;
+  border: none !important;
+  border-radius: 18px !important;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.card-img-top {
+  height: 190px;
+  object-fit: cover;
+}
+
+.progress {
+  height: 18px !important;
+  background-color: #e2e8f0 !important;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6) !important;
+  font-weight: 600;
+  font-size: 0.78rem;
+}
+
+.card-title {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.quiz-answer-card {
+  border: 1.5px solid #e2e8f0 !important;
+  border-radius: 12px !important;
+  transition: all 0.2s ease;
+}
+
+.quiz-answer-card:hover {
+  cursor: pointer;
+  background-color: #f8fafc;
+  border-color: #6366f1 !important;
+  transform: translateX(6px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.15);
 }
 
 .question-footer {
-    border-top: 1px solid rgba(0, 0, 0, 0);
-    display: flex;
-    justify-content: space-between;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 14px;
+  margin-top: 18px;
+  color: #475569;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed) !important;
+  border: none !important;
+  border-radius: 10px !important;
+  padding: 8px 18px !important;
+  font-weight: 600 !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease !important;
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(124, 58, 237, 0.4);
+}
+
+.bg-success {
+  background: linear-gradient(135deg, #10b981, #059669) !important;
+  border-color: #059669 !important;
+  color: white !important;
+}
+
+.bg-danger {
+  background: linear-gradient(135deg, #ef4444, #dc2626) !important;
+  border-color: #dc2626 !important;
+  color: white !important;
+}
+
+.disabled-answers {
+  pointer-events: none;
+}
+
+.endscreen-img {
+  width: 120px;
 }
